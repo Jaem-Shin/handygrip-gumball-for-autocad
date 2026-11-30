@@ -127,6 +127,16 @@ Open from the grip menu → Settings, or with `HGRIPSETTINGS`. The preview updat
 
 ## License
 
-Free to use for personal, commercial and educational work. Modification, redistribution and reverse engineering are not permitted. See [LICENSE.txt](LICENSE.txt). The source code is not public.
+**PolyForm Noncommercial License 1.0.0** ([LICENSE.txt](LICENSE.txt)).
+
+- Free for noncommercial purposes (personal study, hobby, research) and for schools, research organizations, government institutions and other noncommercial organizations.
+- Commercial use, such as work at a for-profit company or resale, needs permission from the copyright holder: [aselp.com](https://aselp.com/about/#contact).
+- For noncommercial purposes you may copy and share it, as long as you pass on the license and the notice below.
+
+```
+Required Notice: Copyright (c) 2026 신재민 (Jaem-Shin)
+```
+
+The source code is not public.
 
 Questions and bug reports: [Issues](https://github.com/Jaem-Shin/handygrip-gumball-for-autocad/issues).

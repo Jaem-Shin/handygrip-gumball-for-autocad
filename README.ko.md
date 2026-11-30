@@ -175,6 +175,16 @@
 
 ## 라이선스
 
-개인·회사·교육 목적 모두 무료로 쓸 수 있습니다. 수정·재배포·역분석은 허용하지 않습니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)를 보세요. 소스 코드는 공개하지 않습니다.
+**PolyForm Noncommercial License 1.0.0** ([LICENSE.txt](LICENSE.txt)).
+
+- 비상업 목적(개인 공부·취미·연구)과 학교·연구기관·정부 기관·비영리 단체는 무료로 쓸 수 있습니다.
+- 영리 회사의 업무, 판매 등 상업 목적으로 쓰려면 저작권자의 허락이 필요합니다. 문의: [aselp.com](https://aselp.com/about/#contact)
+- 비상업 목적이라면 복사·공유할 수 있습니다. 이때 라이선스와 아래 표시를 함께 전해 주세요.
+
+```
+Required Notice: Copyright (c) 2026 신재민 (Jaem-Shin)
+```
+
+소스 코드는 공개하지 않습니다.
 
 문의와 버그 제보: [Issues](https://github.com/Jaem-Shin/handygrip-gumball-for-autocad/issues)

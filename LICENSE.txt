@@ -1,55 +1,161 @@
-HandyGrip 사용 약관 (End User License Agreement)
-Copyright (c) 2026 Jaem-Shin. All rights reserved.
+﻿HandyGrip — License / 라이선스
+Required Notice: Copyright (c) 2026 신재민 (Jaem-Shin)
 
-[한국어]
+HandyGrip은 아래 PolyForm Noncommercial License 1.0.0으로 배포합니다.
+HandyGrip is licensed under the PolyForm Noncommercial License 1.0.0 below.
 
-1. 사용 허락
-   HandyGrip(이하 "소프트웨어")은 개인·회사·교육 목적에 관계없이 무료로 설치하고 사용할 수 있습니다.
+[요약 — 이해를 돕기 위한 글이며, 효력은 아래 영어 원문에 있습니다]
+- 비상업 목적(개인 공부·취미·연구)과 학교·연구기관·정부 기관·비영리 단체는 무료로 쓸 수 있습니다.
+- 영리 회사의 업무, 판매 등 상업 목적으로 쓰려면 저작권자의 허락이 필요합니다.
+  문의: https://aselp.com/about/#contact
+- 비상업 목적이라면 복사·공유·수정할 수 있습니다. 이때 이 라이선스와 위 Required Notice 줄을 함께 전해야 합니다.
+- 보증 없이 "있는 그대로" 제공됩니다. 중요한 도면은 작업 전에 백업하세요.
+- HandyGrip은 Robert McNeel & Associates와 관계없는 독립 프로젝트입니다.
+  Rhino·Rhinoceros는 Robert McNeel & Associates의 상표이고, "Gumball"은 동작 방식을 설명하기 위해서만 씁니다.
+  AutoCAD는 Autodesk, Inc.의 상표입니다.
 
-2. 금지 사항
-   다음 행위는 저작권자의 서면 허락 없이 할 수 없습니다.
-   - 소프트웨어를 수정하거나, 이를 바탕으로 다른 프로그램을 만드는 것
-   - 소프트웨어의 전부 또는 일부를 복사해 다른 곳에 재배포·판매·대여하는 것
-   - 역컴파일·역분석 등으로 소스 코드를 알아내려는 것
-   - 저작권 표시를 지우거나 바꾸는 것
-   소프트웨어를 공유하고 싶다면 공식 배포 페이지 링크를 알려 주세요.
-   https://github.com/Jaem-Shin/handygrip-gumball-for-autocad
+[Summary — for convenience only; the license text below governs]
+- Free for noncommercial purposes (personal study, hobby, research) and for schools,
+  research organizations, government institutions and other noncommercial organizations.
+- Commercial use, such as work at a for-profit company or resale, needs permission
+  from the copyright holder: https://aselp.com/about/#contact
+- For noncommercial purposes you may copy, share and modify it, as long as you pass on
+  this license and the Required Notice line above.
+- Provided "as is", without warranty. Back up important drawings before use.
+- HandyGrip is an independent project and is not affiliated with or endorsed by
+  Robert McNeel & Associates. Rhino and Rhinoceros are trademarks of Robert McNeel & Associates;
+  "Gumball" is used only to describe how the tool works. AutoCAD is a trademark of Autodesk, Inc.
 
-3. 보증 없음
-   소프트웨어는 "있는 그대로" 제공되며, 어떠한 보증도 하지 않습니다.
-   중요한 도면은 작업 전에 백업하세요. 소프트웨어 사용으로 생긴 손해에 대해 저작권자는 책임지지 않습니다.
+------------------------------------------------------------------------
 
-4. 상표
-   HandyGrip은 Robert McNeel & Associates와 관계없는 독립 프로젝트입니다.
-   Rhino, Rhinoceros는 Robert McNeel & Associates의 상표이며, "Gumball"은 동작 방식을 설명하기 위해서만 씁니다.
-   AutoCAD는 Autodesk, Inc.의 상표입니다.
+# PolyForm Noncommercial License 1.0.0
 
-5. 약관 변경
-   이 약관은 새 버전과 함께 바뀔 수 있으며, 각 버전에는 함께 배포된 약관이 적용됩니다.
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
 
+## Acceptance
 
-[English]
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
 
-1. License grant
-   You may install and use HandyGrip (the "Software") free of charge for personal, commercial and educational purposes.
+## Copyright License
 
-2. Restrictions
-   Without prior written permission from the copyright holder, you may not:
-   - modify the Software or create derivative works based on it;
-   - copy, redistribute, sell, rent or sublicense all or any part of the Software;
-   - decompile, disassemble or otherwise reverse engineer the Software;
-   - remove or alter any copyright notice.
-   To share the Software, please share the official download page:
-   https://github.com/Jaem-Shin/handygrip-gumball-for-autocad
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
 
-3. No warranty
-   The Software is provided "as is", without warranty of any kind. Back up important drawings before use.
-   In no event shall the copyright holder be liable for any damages arising from the use of the Software.
+## Distribution License
 
-4. Trademarks
-   HandyGrip is an independent project and is not affiliated with or endorsed by Robert McNeel & Associates.
-   Rhino and Rhinoceros are trademarks of Robert McNeel & Associates; "Gumball" is used only to describe how the tool works.
-   AutoCAD is a trademark of Autodesk, Inc.
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
 
-5. Changes
-   These terms may change with new versions; each version is governed by the terms distributed with it.
+## Notices
+
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.
